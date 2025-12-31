@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS';
+    color: #71767C;
+}
+
+.container{
+    padding: 0.5rem 0;
+    border-radius: 1rem;
+    width: 50vw;
+    background-color: #adcdf1;
+
+    margin: auto;
+}
+
+.head{
+    text-align: center;
+    margin: 1rem;
+    
+}
+
+.both{
+    width: 100%;
+    margin: auto;
+    text-align: center;
+}
+
+.both  input{
+    height: auto;
+     padding: 5px;
+     color: #C1C6D0;
+     width: 35vw;
+     border: 1px solid #C1C6D0;
+     border-radius: 3px;
+}
+
+.both button{
+    padding: 5px;
+    height: auto;
+    width: 10vw;
+    border: none;
+    border-radius: 3px;
+    background-color: #3182DE;
+}
+
+
+#task {
+    display: flex;
+    /* border-top: #71767C; */
+    width: 47vw;
+    margin: auto;
+    padding: 1rem 0 ;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid  #71767C;
+}
+.tasks{
+    margin-top: 1rem;
+    
+}
+ 
+#checkbox {
+    /* padding-left: 5rem; */
+    width: 20px;
+    border-radius: 100%;
+}
+
+.tsk-1 p, .tsk-2 p, .tsk-3 p, .tsk-4 p,.tsk-5 p {
+    margin-right:auto ;
+}
+
+.tsk-5{
+    border-bottom: 1px solid  #71767C;
+
+}
+
+footer{
+    /* background-color: aquamarine; */
+    display: flex;
+    width: 47vw;
+    margin: auto;
+    padding-top: 1rem;
+    margin-top: 1rem;
+    /* border-top:1px solid #71767C; */
+
+}
+
+footer p{
+    margin-right: auto;
+}
+
+button:hover{
+    cursor: pointer;
+}
+
+i:hover{
+    cursor: pointer;
+
+}
